@@ -21,6 +21,7 @@ const Sidebar = () => {
 
       <nav className="sidebar-menu">
         <NavLink to="/dashboard"><FaClipboardList /> Dashboard</NavLink>
+        <NavLink to="/ad"><FaSchool /> Advertisement</NavLink>
         <NavLink to="/school"><FaSchool /> School</NavLink>
         <NavLink to="/college"><FaUniversity /> College</NavLink>
         <NavLink to="/course"><FaBook /> Course</NavLink>
